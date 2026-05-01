@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BddOnlySuite" verbose="1">
+    <listeners>
+        <listener class-name="framework.reporting.CustomHtmlReportListener"/>
+        <listener class-name="framework.listeners.RetryTransformer"/>
+        <listener class-name="framework.listeners.ExecutionAuditListener"/>
+    </listeners>
+
+    <test name="BDD_Phase3_Cucumber_TestNG" parallel="methods" thread-count="4">
+        <classes>
+            <class name="learning.phase5.runner.Phase3CucumberTestNGRunner"/>
+        </classes>
+    </test>
+
+    <test name="BDD_Phase4_Cucumber_TestNG" parallel="methods" thread-count="4">
+        <classes>
+            <class name="learning.phase5.runner.Phase4CucumberTestNGRunner"/>
+        </classes>
+    </test>
+
+    <test name="BDD_Phase7_Cucumber_TestNG" parallel="methods" thread-count="4">
+        <classes>
+            <class name="learning.phase5.runner.Phase7CucumberTestNGRunner"/>
+        </classes>
+    </test>
+</suite>
+

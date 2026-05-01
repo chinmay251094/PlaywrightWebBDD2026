@@ -1,0 +1,61 @@
+### Build outputs (Maven) — never commit
+target/
+test-output/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+### Compiled / packaged
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+### Logs (if created outside target/)
+*.log
+logs/
+
+### OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+### JVM crashes
+hs_err_pid*
+replay_pid*
+
+### IDE — local machine state (prefer not in remote)
+.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+
+### VS Code (omit if your team commits shared launch configs)
+.vscode/
+
+### Cursor local workspace data
+.cursor/
+
+### Sensitive / local overrides (templates only in repo if needed)
+.env
+.env.*
+*.local.properties
+**/secrets.properties
+
+### Optional: uncomment if Playwright installs browsers inside project folder
+# playwright/.cache/
+
+### Temporary / backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~

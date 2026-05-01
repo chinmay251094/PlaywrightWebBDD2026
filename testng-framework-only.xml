@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FrameworkOnlySuite" verbose="1">
+    <listeners>
+        <listener class-name="framework.reporting.CustomHtmlReportListener"/>
+        <listener class-name="framework.listeners.RetryTransformer"/>
+        <listener class-name="framework.listeners.ExecutionAuditListener"/>
+    </listeners>
+
+    <!-- Pure BDD execution for framework package -->
+    <test name="Framework_BDD_TestNG" parallel="methods" thread-count="2">
+        <classes>
+            <class name="framework.bdd.runner.FrameworkCucumberTestNGRunner"/>
+        </classes>
+    </test>
+</suite>
